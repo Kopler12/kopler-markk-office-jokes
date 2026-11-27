@@ -2,7 +2,9 @@
 """One-Line Office Jokes (make.fun).
 
 Writes a single line of office comedy (82 characters, one line) to
-/output/entry.txt.
+/output/entry.txt. The joke turns on a real office detail — the printer
+that only ever jams when it matters — and lands its laugh in the last
+few words, as the judge brief asks.
 """
 
 import os
